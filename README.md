@@ -27,6 +27,3 @@ The work was inspired by numerous online resources, research papers, and open‑
 
 This software is provided **as‑is**, without any warranty. Running it on a live game may violate the game's terms of service; we assume no liability for any misuse. Use this project only to learn and experiment in a responsible manner.
 
----
-
-*For more details on the architecture, setup, and individual contributions, please refer to the project documentation (if included).*
